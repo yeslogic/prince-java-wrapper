@@ -1,3 +1,8 @@
+2.0.0 (2026-12-09)
+==================
+* Rewrite `Prince` and `PrinceControl` to use a fluent interface.
+* Fix an issue in `PrinceControl` where resources would persist between jobs.
+
 1.5.0 (2025-06-27)
 ==================
 * Support --no-local-files in control interface (thanks @mash-erdene).
